@@ -1,0 +1,504 @@
+{
+  "metadata_before": {
+    "industry_tags_empty": 0,
+    "sub_industry_tags_empty": 0,
+    "occupation_tags_empty": 0,
+    "domain_tags_empty": 0,
+    "risk_tags_empty": 2,
+    "service_tags_empty": 0,
+    "content_applicability_empty": 1,
+    "country_tags_empty": 0,
+    "primary_intent_empty": 3,
+    "negative_tokens_empty": 0,
+    "semantic_anchor_tokens_empty": 15,
+    "retrieval_gate_empty": 0
+  },
+  "metadata_after": {
+    "industry_tags_empty": 0,
+    "sub_industry_tags_empty": 0,
+    "occupation_tags_empty": 0,
+    "domain_tags_empty": 0,
+    "risk_tags_empty": 0,
+    "service_tags_empty": 0,
+    "content_applicability_empty": 0,
+    "country_tags_empty": 0,
+    "primary_intent_empty": 0,
+    "negative_tokens_empty": 0,
+    "semantic_anchor_tokens_empty": 0,
+    "retrieval_gate_empty": 0
+  },
+  "sections_before": {
+    "parent_section_empty": 38720,
+    "body_text_empty": 1746
+  },
+  "sections_after": {
+    "parent_section_empty": 0,
+    "body_text_empty": 0
+  },
+  "updated_metadata_rows": 20,
+  "updated_section_rows": 38787,
+  "metadata_updates_by_field": {
+    "risk_tags": 2,
+    "retrieval_gate": 3,
+    "content_applicability": 1,
+    "primary_intent": 3,
+    "semantic_anchor_tokens": 15
+  },
+  "section_updates": {
+    "parent_section_id": 38720,
+    "body_text": 1746
+  },
+  "sample_docs": [
+    {
+      "doc_id": "69369a19-a0be-5bd6-8ac6-19bd8e8a06ec",
+      "file_name": "directions on prudential norms on income recognition and asset classification.pdf",
+      "source_rel_path": "Data/banking financial services/bank manager/directions on prudential norms on income recognition and asset classification.pdf",
+      "changes": {
+        "risk_tags": {
+          "before": [],
+          "after": [
+            "rbi irac norms",
+            "income recognition asset classification",
+            "prudential norms asset classification"
+          ]
+        },
+        "retrieval_gate": {
+          "before": {
+            "risk": [],
+            "domain": [
+              "banking prudential regulation",
+              "asset classification"
+            ],
+            "industry": [
+              "banking_financial_services"
+            ],
+            "must_match": [
+              "industry",
+              "domain"
+            ],
+            "should_match": [
+              "risk",
+              "content_scope"
+            ],
+            "content_scope": [
+              "internal audit reports",
+              "regulatory compliance filings",
+              "financial statements",
+              "board risk committee reports"
+            ],
+            "min_anchor_match": 2
+          },
+          "after": {
+            "must_match": [
+              "industry",
+              "domain"
+            ],
+            "should_match": [
+              "risk",
+              "content_scope"
+            ],
+            "min_anchor_match": 2,
+            "industry": [
+              "banking_financial_services"
+            ],
+            "domain": [
+              "banking prudential regulation",
+              "asset classification"
+            ],
+            "risk": [
+              "rbi irac norms",
+              "income recognition asset classification",
+              "prudential norms asset classification"
+            ],
+            "content_scope": [
+              "internal audit reports",
+              "regulatory compliance filings",
+              "financial statements",
+              "board risk committee reports"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "doc_id": "f56d7474-1a92-554c-a3aa-1e5fbc8bdb27",
+      "file_name": "indian nursing council professional code of ethics.pdf",
+      "source_rel_path": "Data/healthcare medical/nurse/indian nursing council professional code of ethics.pdf",
+      "changes": {
+        "content_applicability": {
+          "before": [],
+          "after": [
+            "professional ethics",
+            "patient confidentiality",
+            "healthcare standards"
+          ]
+        },
+        "primary_intent": {
+          "before": [],
+          "after": [
+            "non_marketing_regulation"
+          ]
+        },
+        "retrieval_gate": {
+          "before": {
+            "risk": [
+              "breach of patient confidentiality",
+              "professional misconduct in nursing practice"
+            ],
+            "domain": [
+              "professional ethics",
+              "patient confidentiality",
+              "healthcare standards"
+            ],
+            "industry": [
+              "healthcare_medical"
+            ],
+            "must_match": [
+              "industry",
+              "domain"
+            ],
+            "should_match": [
+              "risk",
+              "content_scope"
+            ],
+            "content_scope": [],
+            "min_anchor_match": 2
+          },
+          "after": {
+            "must_match": [
+              "industry",
+              "domain"
+            ],
+            "should_match": [
+              "risk",
+              "content_scope"
+            ],
+            "min_anchor_match": 2,
+            "industry": [
+              "healthcare_medical"
+            ],
+            "domain": [
+              "professional ethics",
+              "patient confidentiality",
+              "healthcare standards"
+            ],
+            "risk": [
+              "breach of patient confidentiality",
+              "professional misconduct in nursing practice"
+            ],
+            "content_scope": [
+              "professional ethics",
+              "patient confidentiality",
+              "healthcare standards"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "doc_id": "cfe7837a-cbdb-57e5-aa26-a30ae7d8d42f",
+      "file_name": "The Representation of the People Act, 1951.pdf",
+      "source_rel_path": "Data/public administration political campaigning/political candidate/The Representation of the People Act, 1951.pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "political advertising standards",
+            "campaign finance disclosure"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "28f650b5-8cf9-5fdf-8284-3b388a01c415",
+      "file_name": "ncdrc officers and employees terms of service and administrative rules 2023.pdf",
+      "source_rel_path": "Data/consumer protection trade/business owner/ncdrc officers and employees terms of service and administrative rules 2023.pdf",
+      "changes": {
+        "risk_tags": {
+          "before": [],
+          "after": [
+            "ncdrc officer terms",
+            "consumer disputes redressal commission",
+            "ncdrc employment conditions"
+          ]
+        },
+        "retrieval_gate": {
+          "before": {
+            "risk": [],
+            "domain": [
+              "consumer_court_staffing",
+              "judicial_service_conditions"
+            ],
+            "industry": [
+              "consumer_protection_trade"
+            ],
+            "must_match": [
+              "industry",
+              "domain"
+            ],
+            "should_match": [
+              "risk",
+              "content_scope"
+            ],
+            "content_scope": [
+              "judicial_administration",
+              "civil_service_operations"
+            ],
+            "min_anchor_match": 2
+          },
+          "after": {
+            "must_match": [
+              "industry",
+              "domain"
+            ],
+            "should_match": [
+              "risk",
+              "content_scope"
+            ],
+            "min_anchor_match": 2,
+            "industry": [
+              "consumer_protection_trade"
+            ],
+            "domain": [
+              "consumer_court_staffing",
+              "judicial_service_conditions"
+            ],
+            "risk": [
+              "ncdrc officer terms",
+              "consumer disputes redressal commission",
+              "ncdrc employment conditions"
+            ],
+            "content_scope": [
+              "judicial_administration",
+              "civil_service_operations"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "doc_id": "5c68b754-1e59-596f-9dda-49f0f7d83dc5",
+      "file_name": "Civil Aviation Requirements- Facilities to be provided to passengers by airlines due to denied boarding, cancellation of flights and delays in flights.pdf",
+      "source_rel_path": "Data/aviation travel/airline marketer/Civil Aviation Requirements- Facilities to be provided to passengers by airlines due to denied boarding, cancellation of flights and delays in flights.pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "aviation_passenger_rights",
+            "passenger_disclosure_standards"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "6bdd379c-3c22-539f-bdf1-52511be1e330",
+      "file_name": "Passenger Charter- Know Your Rights When You Fly.pdf",
+      "source_rel_path": "Data/aviation travel/airline marketer/Passenger Charter- Know Your Rights When You Fly.pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "aviation_passenger_rights_regulation",
+            "consumer_disclosure_standards"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "f3c01a0d-83f8-5165-b136-7c938f7e5cc0",
+      "file_name": "The Aircraft Rules, 1937.pdf",
+      "source_rel_path": "Data/aviation travel/airline operator/The Aircraft Rules, 1937.pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "aviation_safety_disclosures",
+            "airline_advertising_standards"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "81dbb897-4c06-5451-81a1-bf94a7106894",
+      "file_name": "AICTE Circular Regarding Misleading Headlines in Recent Media Reports.pdf",
+      "source_rel_path": "Data/education/journalist/AICTE Circular Regarding Misleading Headlines in Recent Media Reports.pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "educational_regulatory_compliance",
+            "public_media_disclosures"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "28b02a17-24c4-5820-b64e-64ffc97d40d4",
+      "file_name": "The University Grants Commission Act, 1956 and Rules & Regulations.pdf",
+      "source_rel_path": "Data/education/university administrator/The University Grants Commission Act, 1956 and Rules & Regulations.pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "higher_education_accreditation",
+            "degree_authorization_standards",
+            "academic_program_compliance"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "b9f34702-38ca-52f1-9c9d-385af89fb8f2",
+      "file_name": "Handbook on Media Matters of CEOs & DEOs.pdf",
+      "source_rel_path": "Data/government public administration/chief electoral officer/Handbook on Media Matters of CEOs & DEOs.pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "electoral_advertising_regulation",
+            "political_campaign_compliance"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "a3bcb827-11f2-59be-975e-8c50c2795102",
+      "file_name": "The Gazette of India Extraordinary (Part II\u2014Section 3\u2014Sub-section (i)).pdf",
+      "source_rel_path": "Data/government public administration/compliance officer/The Gazette of India Extraordinary (Part II\u2014Section 3\u2014Sub-section (i)).pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "statutory_notifications",
+            "legislative_compliance"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "c49a276c-7030-50a1-a9cc-3113c1b42095",
+      "file_name": "Compendium of Instruction on Media Related Matters.pdf",
+      "source_rel_path": "Data/media advertising/political campaign manager/Compendium of Instruction on Media Related Matters.pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "election_media_regulations",
+            "political_advertising_standards"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "54ed51b3-8c60-598c-a14c-56314465bfec",
+      "file_name": "Veterinary Council of India (Amendment) Regulations, 2005.pdf",
+      "source_rel_path": "Data/medical healthcare/veterinary practitioner/Veterinary Council of India (Amendment) Regulations, 2005.pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "veterinary_professional_conduct",
+            "veterinary_advertising_compliance"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "dcb13de3-4dc8-58db-a77e-a353c8a80da4",
+      "file_name": "Cable Television Networks (Amendment) Rules, 2021.pdf",
+      "source_rel_path": "Data/media entertainment/broadcaster/Cable Television Networks (Amendment) Rules, 2021.pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "cable_television_regulation",
+            "broadcasting_standards",
+            "advertising_standards"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "d10f1132-dd7b-5ebe-b986-8c359a07e0b5",
+      "file_name": "The Architects Act, 1972.pdf",
+      "source_rel_path": "Data/professional services/architect/The Architects Act, 1972.pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "architectural licensing",
+            "professional conduct standards"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "d5fb6e5c-3561-50c5-a257-31d03e38b241",
+      "file_name": "AMFI Guidance on MFD Nomenclature.pdf",
+      "source_rel_path": "Data/banking financial services/mutual fund distributor/AMFI Guidance on MFD Nomenclature.pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "financial_marketing_compliance",
+            "distributor_disclosure_standards"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "f46001b5-511b-516b-8d70-0c9869af3a83",
+      "file_name": "Indian Veterinary Council (Amendment) Rules, 2017.pdf",
+      "source_rel_path": "Data/medical healthcare/veterinary practitioner/Indian Veterinary Council (Amendment) Rules, 2017.pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "veterinary professional regulation",
+            "veterinary electoral procedures"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "cdfddff0-0157-507f-8d97-44a4b67c3ee0",
+      "file_name": "Indian Veterinary Council Rules, 1985.pdf",
+      "source_rel_path": "Data/medical healthcare/veterinary practitioner/Indian Veterinary Council Rules, 1985.pdf",
+      "changes": {
+        "semantic_anchor_tokens": {
+          "before": [],
+          "after": [
+            "veterinary professional licensing",
+            "veterinary practice standards"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "c8848157-1de1-5f2e-9fbe-98725e919d9b",
+      "file_name": "fiu-ind aml cft guidelines for vda.pdf",
+      "source_rel_path": "Data/technology data/web3 crypto/fiu-ind aml cft guidelines for vda.pdf",
+      "changes": {
+        "primary_intent": {
+          "before": [],
+          "after": [
+            "marketing_and_compliance"
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "bf06536a-b87b-51dd-aa19-8daccf24eb5e",
+      "file_name": "trai regulation on unsolicited commercial communications 2018.pdf",
+      "source_rel_path": "Data/telecom/network provider/trai regulation on unsolicited commercial communications 2018.pdf",
+      "changes": {
+        "primary_intent": {
+          "before": [],
+          "after": [
+            "marketing_and_compliance"
+          ]
+        }
+      }
+    }
+  ]
+}

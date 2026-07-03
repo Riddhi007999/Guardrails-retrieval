@@ -1,0 +1,174 @@
+{
+  "before": {
+    "industry_tags_empty": 0,
+    "sub_industry_tags_empty": 0,
+    "occupation_tags_empty": 0,
+    "domain_tags_empty": 0,
+    "risk_tags_empty": 2,
+    "service_tags_empty": 0,
+    "content_applicability_empty": 1,
+    "country_tags_empty": 0,
+    "languages_empty": 21,
+    "primary_intent_empty": 3,
+    "negative_tokens_empty": 0,
+    "semantic_anchor_tokens_empty": 15
+  },
+  "after": {
+    "industry_tags_empty": 0,
+    "sub_industry_tags_empty": 0,
+    "occupation_tags_empty": 0,
+    "domain_tags_empty": 0,
+    "risk_tags_empty": 0,
+    "service_tags_empty": 0,
+    "content_applicability_empty": 0,
+    "country_tags_empty": 0,
+    "languages_empty": 0,
+    "primary_intent_empty": 0,
+    "negative_tokens_empty": 0,
+    "semantic_anchor_tokens_empty": 0
+  },
+  "updated_rows": 158,
+  "unmatched_docs": [],
+  "sample_updates": [
+    {
+      "doc_id": "40f3c3e2-0af9-5fa0-8590-e2e4ec88a342",
+      "file_name": "advisory on print media advertising and government campaign guidelines.pdf",
+      "source_rel_path": "Data/media advertising entertainment/broadcasting network manager/advisory on print media advertising and government campaign guidelines.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/media advertising entertainment/broadcasting network manager/advisory on print media advertising and government campaign guidelines.pdf"
+    },
+    {
+      "doc_id": "81dbb897-4c06-5451-81a1-bf94a7106894",
+      "file_name": "AICTE Circular Regarding Misleading Headlines in Recent Media Reports.pdf",
+      "source_rel_path": "Data/education/journalist/AICTE Circular Regarding Misleading Headlines in Recent Media Reports.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/education/journalist/AICTE Circular Regarding Misleading Headlines in Recent Media Reports.pdf"
+    },
+    {
+      "doc_id": "d5fb6e5c-3561-50c5-a257-31d03e38b241",
+      "file_name": "AMFI Guidance on MFD Nomenclature.pdf",
+      "source_rel_path": "Data/banking financial services/mutual fund distributor/AMFI Guidance on MFD Nomenclature.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/banking financial services/mutual fund distributor/AMFI Guidance on MFD Nomenclature.pdf"
+    },
+    {
+      "doc_id": "c4845197-cbf1-503e-8d68-0761fe2fdb76",
+      "file_name": "AMFI Master Circular for Mutual Fund Distributors.pdf",
+      "source_rel_path": "Data/banking financial services/mutual fund distributor/AMFI Master Circular for Mutual Fund Distributors.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/banking financial services/mutual fund distributor/AMFI Master Circular for Mutual Fund Distributors.pdf"
+    },
+    {
+      "doc_id": "b2a251da-0833-5a86-88b3-db95b085c5a6",
+      "file_name": "approval process handbook.pdf",
+      "source_rel_path": "Data/education training/engineering college dean/approval process handbook.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/education training/engineering college dean/approval process handbook.pdf"
+    },
+    {
+      "doc_id": "aaa2bc7e-0c10-5529-b166-c5ba65759f26",
+      "file_name": "Architects (Professional Conduct) Regulations, 1989.pdf",
+      "source_rel_path": "Data/professional services architecture/architect/Architects (Professional Conduct) Regulations, 1989.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/professional services architecture/architect/Architects (Professional Conduct) Regulations, 1989.pdf"
+    },
+    {
+      "doc_id": "a1ab3003-eb73-5e62-98f4-181ea0b310e2",
+      "file_name": "association of mutual funds in india.pdf",
+      "source_rel_path": "Data/finance securities/asset management compliance officer/association of mutual funds in india.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/finance securities/asset management compliance officer/association of mutual funds in india.pdf"
+    },
+    {
+      "doc_id": "dcb13de3-4dc8-58db-a77e-a353c8a80da4",
+      "file_name": "Cable Television Networks (Amendment) Rules, 2021.pdf",
+      "source_rel_path": "Data/media entertainment/broadcaster/Cable Television Networks (Amendment) Rules, 2021.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/media entertainment/broadcaster/Cable Television Networks (Amendment) Rules, 2021.pdf"
+    },
+    {
+      "doc_id": "ead8351f-98a3-50f9-babf-3a903b5944c9",
+      "file_name": "cable tv programme and advertising code updated 2025.pdf",
+      "source_rel_path": "Data/media advertising entertainment/broadcasting network manager/cable tv programme and advertising code updated 2025.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/media advertising entertainment/broadcasting network manager/cable tv programme and advertising code updated 2025.pdf"
+    },
+    {
+      "doc_id": "ef4591cc-2f94-517c-b061-80232da57f5e",
+      "file_name": "cag audit report on environmental clearance and compliance framework.pdf",
+      "source_rel_path": "Data/consumer protection trade/consumer goods marketer/cag audit report on environmental clearance and compliance framework.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/consumer protection trade/consumer goods marketer/cag audit report on environmental clearance and compliance framework.pdf"
+    },
+    {
+      "doc_id": "87fa94f8-d629-584c-8c8f-823490b5e774",
+      "file_name": "ccpa guidelines for prevention and regulation of greenwashing claims 2024.pdf",
+      "source_rel_path": "Data/consumer protection trade/business owner/ccpa guidelines for prevention and regulation of greenwashing claims 2024.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/consumer protection trade/business owner/ccpa guidelines for prevention and regulation of greenwashing claims 2024.pdf"
+    },
+    {
+      "doc_id": "8b6b6966-8cc7-5e7d-b27f-bed668d32e9f",
+      "file_name": "cdsco medical devices rules 2017.pdf",
+      "source_rel_path": "Data/medical healthcare/chemist/cdsco medical devices rules 2017.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/medical healthcare/chemist/cdsco medical devices rules 2017.pdf"
+    },
+    {
+      "doc_id": "05667a22-0d93-594f-b494-bd7fd6939394",
+      "file_name": "central consumer protection authority.pdf",
+      "source_rel_path": "Data/consumer protection trade/business owner/central consumer protection authority.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/consumer protection trade/business owner/central consumer protection authority.pdf"
+    },
+    {
+      "doc_id": "36293d2e-e593-5cf1-9d46-743275e85d6d",
+      "file_name": "chartered accountant act 1949.pdf",
+      "source_rel_path": "Data/professional services/business owner/chartered accountant act 1949.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/professional services/business owner/chartered accountant act 1949.pdf"
+    },
+    {
+      "doc_id": "5c68b754-1e59-596f-9dda-49f0f7d83dc5",
+      "file_name": "Civil Aviation Requirements- Facilities to be provided to passengers by airlines due to denied boarding, cancellation of flights and delays in flights.pdf",
+      "source_rel_path": "Data/aviation travel/airline marketer/Civil Aviation Requirements- Facilities to be provided to passengers by airlines due to denied boarding, cancellation of flights and delays in flights.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/aviation travel/airline marketer/Civil Aviation Requirements- Facilities to be provided to passengers by airlines due to denied boarding, cancellation of flights and delays in flights.pdf"
+    },
+    {
+      "doc_id": "7915fdeb-3957-5e52-bdf8-b0645678fe1e",
+      "file_name": "clinical establishments operational guidelines for clinical laboratories.pdf",
+      "source_rel_path": "Data/medical healthcare/clinical laboratory operator/clinical establishments operational guidelines for clinical laboratories.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/medical healthcare/clinical laboratory operator/clinical establishments operational guidelines for clinical laboratories.pdf"
+    },
+    {
+      "doc_id": "e89e538e-e506-5518-b472-6f787eb91951",
+      "file_name": "code of conduct for mutual fund distributors.pdf",
+      "source_rel_path": "Data/finance securities/asset management compliance officer/code of conduct for mutual fund distributors.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/finance securities/asset management compliance officer/code of conduct for mutual fund distributors.pdf"
+    },
+    {
+      "doc_id": "ff8de90b-95f1-5e5b-9f6d-440f3a7d908d",
+      "file_name": "code of conduct of fdc limited.pdf",
+      "source_rel_path": "Data/fashion creative design/apparel brand director/code of conduct of fdc limited.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/fashion creative design/apparel brand director/code of conduct of fdc limited.pdf"
+    },
+    {
+      "doc_id": "5bed6011-7f7c-574b-8e12-4bda789bbf45",
+      "file_name": "code of ethics_1.pdf",
+      "source_rel_path": "Data/professional services/business owner/code of ethics_1.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/professional services/business owner/code of ethics_1.pdf"
+    },
+    {
+      "doc_id": "50f1414f-43c7-5c8f-a85f-1837ee527e5a",
+      "file_name": "code of ethics for the members of the institute including independence standards.pdf",
+      "source_rel_path": "Data/professional services/business owner/code of ethics for the members of the institute including independence standards.pdf",
+      "matched_by": "path",
+      "metadata_path": "Data/professional services/business owner/code of ethics for the members of the institute including independence standards.pdf"
+    }
+  ]
+}
